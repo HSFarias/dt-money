@@ -1,0 +1,28 @@
+{
+    "transactions": [
+        {
+            "id": 1,
+            "description": "Desenvolvimento de site",
+            "type": "income",
+            "category": "Vendas",
+            "price": 14000,
+            "createdAt": "2026-02-11T14:57:44.812Z"
+        },
+        {
+            "id": 2,
+            "description": "Hamburguer",
+            "type": "Outcome",
+            "category": "Compra",
+            "price": 50,
+            "createdAt": "2026-02-11T14:50:44.812Z"
+        },
+        {
+            "id": 3,
+            "description": "Advogado",
+            "type": "Outcome",
+            "category": "despesas",
+            "price": 1900,
+            "createdAt": "2026-02-11T14:55:44.812Z"
+        }
+    ]
+}

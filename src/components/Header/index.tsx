@@ -1,31 +1,22 @@
 import { HeaderContainer, HeaderContent, NewTransactionButton } from "./styles";
-import * as Dialog from '@radix-ui/react-dialog'
-
-import igniteLogo from "../../assets/dt-logo.svg"
+import * as Dialog from "@radix-ui/react-dialog";
+import igniteLogo from "../../assets/dt-logo.svg";
+import { NewTransactionModal } from "./NewTransactionModal";
 
 export function Header() {
   return (
     <HeaderContainer>
-        <HeaderContent>
-            <img src={igniteLogo} alt=""/>
+      <HeaderContent>
+        <img src={igniteLogo} alt="" />
 
-            <Dialog.Root>
-              <Dialog.Trigger asChild>
-                <NewTransactionButton>Nova Transação</NewTransactionButton>
-              </Dialog.Trigger>
+        <Dialog.Root>
+          <Dialog.Trigger asChild>
+            <NewTransactionButton>Nova Transação</NewTransactionButton>
+          </Dialog.Trigger>
 
-              <Dialog.Portal>
-                <Dialog.Overlay />
-                
-                <Dialog.Content>
-                  <Dialog.Title>Nova Transação</Dialog.Title>
-
-                  <Dialog.Close />
-                </Dialog.Content>
-              </Dialog.Portal>
-            </Dialog.Root>
-        </HeaderContent>
+          <NewTransactionModal />
+        </Dialog.Root>
+      </HeaderContent>
     </HeaderContainer>
   );
 }
- 
