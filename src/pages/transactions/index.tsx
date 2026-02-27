@@ -1,13 +1,15 @@
-import { useContext,} from "react";
 import { Header } from "../../components/Header";
 import { Summary } from "../../components/Header/Summary";
 import { SearchForm } from "./components/searchForm";
 import { PriceHighLight, TransactionsContainer, TransactionsTable } from "./styles";
 import { TransactionsContext } from "../../contexts/transactionsContext";
 import { dateFormatter, priceFormatter } from "../../utils/formater";
+import { useContextSelector } from "use-context-selector";
 
 export function Transactions() {
-  const { transactions} = useContext(TransactionsContext)
+  const transactions = useContextSelector(TransactionsContext, (context) => {
+    return context.transactions;
+  })
 
   return (
     <div>
